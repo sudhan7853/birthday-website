@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Surprise 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Screen 1 -->
+<div id="screen1" class="screen active">
+    <h1>🎂 Happy Birthday <span id="name"></span> 🎂</h1>
+    <p>Click to begin your surprise 👇</p>
+    <button onclick="startSurprise()">Start 🎁</button>
+</div>
+
+<!-- Screen 2 (Auto Slideshow) -->
+<div id="screen2" class="screen">
+    <h2>Memories 📸</h2>
+    <img id="photo" src="images/photo1.jpg" class="photo">
+</div>
+
+<!-- Screen 3 (Final) -->
+<div id="screen3" class="screen">
+    <div class="cake-container">
+        <img src="images/cake.png" class="cake">
+        <div class="candle"></div>
+    </div>
+
+    <h2>🎉 Happy Birthday <span id="finalName"></span> 🎉</h2>
+    <p>Enjoy your special day 😊</p>
+
+    <canvas id="confetti"></canvas>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
